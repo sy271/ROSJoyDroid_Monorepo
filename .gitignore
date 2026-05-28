@@ -20,6 +20,7 @@ node_modules/
 .flutter-plugins-dependencies
 .packages
 pubspec.lock
+docs/
 
 # Logs
 *.log
