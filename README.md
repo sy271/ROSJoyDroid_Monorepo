@@ -35,20 +35,20 @@ Based on the current repository contents in `ROSJoyDroid_v3_1`:
 
 ### 3) GameField UI after pressing GameField
 
-![GameField UI](docs/prototype/03-gamefield-ui.png)
+![GameField UI](docs/prototype/03-gamefield-ui.jpg)
 
 ### 4) Map-to-real coordinate interaction (15 m x 8 m field intent)
 
-![Map to real coordinates](docs/prototype/04-map-to-real-coordinates.png)
+![Map to real coordinates](docs/prototype/04-map-to-real-coordinates.jpg)
 
 ### 5) Auto mode + shooting mechanism flow
 
-![Auto mode and shoot](docs/prototype/05-auto-mode-and-shoot.png)
+![Auto mode and shoot](docs/prototype/05-auto-mode-and-shoot.jpg)
 
 ### 6) Map visualize with robot position indicators and connected status
 
-![Map visualize connected](docs/prototype/06-map-visualize-connected.png)
+![Map visualize connected](docs/prototype/06-map-visualize-connected.jpg)
 
 ### 7) Map visualize timeout / reconnect status case
 
-![Map visualize timeout](docs/prototype/07-map-visualize-timeout.png)
+![Map visualize timeout](docs/prototype/07-map-visualize-timeout.jpg)
