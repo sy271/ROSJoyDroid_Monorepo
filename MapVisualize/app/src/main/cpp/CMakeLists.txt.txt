@@ -1,0 +1,33 @@
+cmake_minimum_required(VERSION 3.22.1)
+project("mapVisualize")
+
+set(CMAKE_CXX_STANDARD 17)
+
+# Find Fast DDS
+find_package(fastdds-prefab REQUIRED)
+
+# Define the path to the cpp folder (optional, if needed for clarity)
+set(SOURCE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+
+# Collect all .cxx files, including geometry_msgs
+file(GLOB_RECURSIVE FASTDDS_GEN
+    "${SOURCE_DIR}/*.cxx"
+    "${SOURCE_DIR}/geometry_msgs/msg/*.cxx"
+)
+
+# Add library
+add_library(${PROJECT_NAME} SHARED
+    mapVisualize.cpp
+    ${FASTDDS_GEN}
+)
+
+# Include directories
+target_include_directories(${PROJECT_NAME} PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}/geometry_msgs/msg/
+)
+
+# Link libraries
+target_link_libraries(${PROJECT_NAME}
+    fastdds-prefab::fastrtps
+    fastdds-prefab::fastcdr
+)
