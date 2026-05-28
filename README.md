@@ -1,6 +1,6 @@
-# ROSJoyDroid v3.1
+# ROSJoyDroid
 
-ROSJoyDroid v3.1 is the UTMRBC Android controller app for robot teleoperation, game-field interaction, and robot position monitoring over DDS/Fast DDS.
+ROSJoyDroid is the UTMRBC Android controller app for robot teleoperation, game-field interaction, and robot position monitoring over DDS/Fast DDS.
 
 ## What This App Does
 
@@ -27,11 +27,11 @@ Based on the current repository contents in `ROSJoyDroid_v3_1`:
 
 ### 1) UTM Robocon team logo (launch identity)
 
-![UTMRBC team logo](docs/prototype/01-team-logo.png)
+![UTMRBC team logo](docs/prototype/01-team-logo.jpg)
 
 ### 2) Main setup page (Wi-Fi + domain/namespace setup context)
 
-![Main connection settings](docs/prototype/02-main-connection-settings.png)
+![Main connection settings](docs/prototype/02-main-connection-settings.jpg)
 
 ### 3) GameField UI after pressing GameField
 
